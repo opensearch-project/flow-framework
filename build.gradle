@@ -54,7 +54,7 @@ buildscript {
         parssonVersion = "1.1.9"
         swaggerVersion = "2.1.49"
         swaggerCoreVersion = "2.2.56"
-        awaitilityVersion= "4.3.0"
+        awaitilityVersion= "4.4.0"
     }
 
     repositories {
