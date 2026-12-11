@@ -11,4 +11,5 @@ Inspired from [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 ### Infrastructure
 ### Documentation
 ### Maintenance
+- Bump org.json:json from 20251224 to 20260814 to address CVE-2026-59171 ([#1549](https://github.com/opensearch-project/flow-framework/pull/1549))
 ### Refactoring
