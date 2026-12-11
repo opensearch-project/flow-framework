@@ -220,7 +220,7 @@ dependencies {
 
     implementation("org.opensearch:opensearch:${opensearch_version}")
     api("org.opensearch:opensearch-ml-client:${opensearch_build}")
-    implementation('org.json:json:20251224')
+    implementation('org.json:json:20260814')
     implementation('com.jayway.jsonpath:json-path:3.0.0') {
         // conflicts with OpenSearch versions
         exclude group: 'org.slf4j', module: 'slf4j-api'
