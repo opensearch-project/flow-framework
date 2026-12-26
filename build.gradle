@@ -220,7 +220,7 @@ dependencies {
 
     implementation("org.opensearch:opensearch:${opensearch_version}")
     api("org.opensearch:opensearch-ml-client:${opensearch_build}")
-    implementation('org.json:json:20251224')
+    implementation('org.json:json:20260814')
     implementation('com.jayway.jsonpath:json-path:3.0.0') {
         // conflicts with OpenSearch versions
         exclude group: 'org.slf4j', module: 'slf4j-api'
@@ -337,6 +337,9 @@ dependencies {
                 force("org.apache.httpcomponents:httpcore:${versions.httpcore}")
                 force("commons-codec:commons-codec:${versions.commonscodec}")
                 force("commons-logging:commons-logging:${versions.commonslogging}")
+                // opensearch-java 3.11+ pulls older httpcore5-reactive and reactor-core than core ships
+                force("org.apache.httpcomponents.core5:httpcore5-reactive:${versions.httpcore5}")
+                force("io.projectreactor:reactor-core:${versions.reactor}")
 
                 // Remote Metadata SDK dependencies
                 force("software.amazon.awssdk:bom:${versions.aws}")
