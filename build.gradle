@@ -337,6 +337,9 @@ dependencies {
                 force("org.apache.httpcomponents:httpcore:${versions.httpcore}")
                 force("commons-codec:commons-codec:${versions.commonscodec}")
                 force("commons-logging:commons-logging:${versions.commonslogging}")
+                // opensearch-java 3.11+ pulls older httpcore5-reactive and reactor-core than core ships
+                force("org.apache.httpcomponents.core5:httpcore5-reactive:${versions.httpcore5}")
+                force("io.projectreactor:reactor-core:${versions.reactor}")
 
                 // Remote Metadata SDK dependencies
                 force("software.amazon.awssdk:bom:${versions.aws}")
